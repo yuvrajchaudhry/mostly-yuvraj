@@ -1,0 +1,29 @@
+#progress{position:fixed;inset:0 0 auto;height:4px;background:var(--o);transform-origin:left;transform:scaleX(0);z-index:5}
+section{scroll-margin:24px}
+#projects{padding-bottom:70px}
+details:nth-child(3) .icon{background:#c4d9ac}
+#about,.chapter,#play,#connect{display:grid;grid-template-columns:38% 1fr;gap:4%;padding:80px 0;border-top:1px solid}
+#about p,.chapter p,#play p{margin:0 0 20px}
+#about p{font-size:clamp(20px,2vw,29px);letter-spacing:-.035em;line-height:1.4}
+.chapter h2{position:sticky;top:30px;align-self:start}
+.entry{position:relative;border-left:1px solid;padding:0 0 48px 32px}
+.entry:last-child{padding-bottom:1px}
+.entry:before{content:"";position:absolute;width:14px;height:14px;background:var(--o);border:2px solid;border-radius:50%;left:-9.5px;top:3px}
+.entry:nth-child(even):before{background:#c1cefa}
+.entry small,.score{font:14px Consolas,monospace}
+.entry h3{margin:10px 0}
+.entry p{max-width:52ch;margin:8px 0}
+#play{background:var(--i);color:var(--p);margin:0 calc(50% - 49.5vw);padding:80px calc(49.5vw - 50%);align-items:center;border:0}
+#play h2{color:var(--o);font-size:clamp(64px,8vw,120px);font-style:italic;margin-bottom:20px}
+.cabinet{background:var(--p);color:var(--i);padding:12px;border-radius:20px;transform:rotate(1.5deg)}
+.score{display:flex;justify-content:space-between;padding:8px 8px 16px}
+#field{background-color:#c1cefa;background-image:radial-gradient(#19191935 1px,transparent 1px);background-size:22px 22px;position:relative;display:grid;place-items:center;height:clamp(280px,28vw,420px);border:2px solid;border-radius:12px;cursor:crosshair;text-align:center;touch-action:manipulation}
+#field h3{font-size:45px;margin-bottom:18px}
+#target{position:absolute;border:3px solid var(--i);border-radius:50%;width:52px;height:52px;background:radial-gradient(var(--i) 17%,var(--p) 18% 45%,var(--i) 46% 52%,var(--o) 53%);cursor:crosshair}
+#connect a{display:flex;align-items:center;justify-content:space-between;padding:18px 0;border-bottom:1px solid #0004;font-size:23px}
+#connect a:hover{color:#bc350a}
+#connect small{font-size:15px}
+#connect h2{font-size:clamp(58px,6vw,100px)}
+@media(max-width:900px){nav{gap:18px}#play{margin:0 -6vw;padding:50px 6vw}}
+@media(max-width:760px){#about,.chapter,#play,#connect{grid-template-columns:1fr;gap:30px;padding-block:46px}.chapter h2{position:static}.entry{margin-left:10px;padding-left:22px}#projects{padding-bottom:40px}nav{gap:13px}nav .edu{display:none}#connect a{font-size:19px}#connect small{font-size:13px}.cabinet{transform:none}}
+@media(max-width:380px){nav{gap:9px;font-size:13px}nav .pill{padding:6px 8px}}
