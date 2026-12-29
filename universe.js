@@ -36,3 +36,48 @@ const observer=new IntersectionObserver(entries=>entries.forEach(e=>{
  if(e.isIntersecting){move(e.target,{y:[20,0],opacity:[.4,1]},{duration:.45});observer.unobserve(e.target)}
 }));
 document.querySelectorAll('.entry').forEach(el=>observer.observe(el));
+
+// Topic positions use percentages so the edges follow the layout at any width.
+const graph = document.querySelector('#graph');
+const topics = [...graph.querySelectorAll('button')];
+const positions = [[24,9],[75,10],[12,34],[45,32],[82,36],[24,61],[76,60],[25,89],[76,88]];
+const edges = [[0,1],[0,2],[0,3],[1,4],[2,3],[3,4],[3,5],[3,6],[4,6],[5,6],[5,7],[7,8]];
+const links = edges.map(([a,b])=>{
+  const line = document.createElementNS('http://www.w3.org/2000/svg','line');
+  line.setAttribute('x1',positions[a][0]);
+  line.setAttribute('y1',positions[a][1]);
+  line.setAttribute('x2',positions[b][0]);
+  line.setAttribute('y2',positions[b][1]);
+  graph.querySelector('svg').append(line);
+  return line;
+});
+let selected = -1;
+function highlightTopic(index){
+  selected = selected===index ? -1 : index;
+  const neighbors = new Set();
+  edges.forEach(([a,b],i)=>{
+    const active = a===selected || b===selected;
+    links[i].classList.toggle('related',active);
+    if(active) neighbors.add(a===selected ? b : a);
+  });
+  topics.forEach((topic,i)=>{
+    topic.setAttribute('aria-pressed',String(i===selected));
+    topic.classList.toggle('related',neighbors.has(i));
+    if(i===selected || neighbors.has(i)) move(topic,{scale:[.94,1.04,1]},{duration:.32,delay:i===selected?0:.09});
+  });
+  document.querySelector('.graph-status').textContent=selected<0?'All topics':topics[selected].textContent+' connects to '+[...neighbors].map(i=>topics[i].textContent).join(', ');
+}
+topics.forEach((topic,i)=>{
+  topic.style.left=positions[i][0]+'%';
+  topic.style.top=positions[i][1]+'%';
+  topic.onclick=()=>highlightTopic(i);
+});
+graph.addEventListener('keydown',e=>{if(e.key==='Escape' && selected!==-1)highlightTopic(selected)});
+graph.addEventListener('click',e=>{if(!e.target.closest('button') && selected!==-1)highlightTopic(selected)});
+const graphObserver=new IntersectionObserver(entries=>{
+  if(!entries[0].isIntersecting)return;
+  graphObserver.disconnect();
+  move(graph.querySelector('svg'),{opacity:[0,1]},{duration:.65});
+  topics.forEach((topic,i)=>move(topic,{scale:[.8,1],opacity:[0,1]},{duration:.32,delay:i*.045}));
+});
+graphObserver.observe(graph);
