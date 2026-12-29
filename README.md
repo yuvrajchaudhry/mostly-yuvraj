@@ -35,4 +35,4 @@ Two dependencies ship with the site. [Motion](https://motion.dev/) powers the an
 
 ## Say hello
 
-[LinkedIn](https://www.linkedin.com/in/yuvrajchaudhry/) · [YouTube](https://youtube.com/@ygamerOnAir) · [Instagram](https://instagram.com/yuvraj.chaudhry) · [Email](mailto:yuvi.chaudhry@gmail.com)
+[LinkedIn](https://www.linkedin.com/in/yuvrajchaudhry/) · [YouTube](https://youtube.com/@ygamerOnAir) · [Instagram](https://instagram.com/yuvraj.chaudhry) · [Email](mailto:yuvraj.chaudhry@yahoo.com)
