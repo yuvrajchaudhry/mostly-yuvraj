@@ -27,8 +27,8 @@ details:nth-child(3) .icon{background:#c4d9ac}
 @media(max-width:900px){nav{gap:18px}#play{margin:0 -6vw;padding:50px 6vw}}
 @media(max-width:760px){#about,.chapter,#play,#connect{grid-template-columns:1fr;gap:30px;padding-block:46px}.chapter h2{position:static}.entry{margin-left:10px;padding-left:22px}#projects{padding-bottom:40px}nav{gap:13px}nav .edu{display:none}#connect a{font-size:19px}#connect small{font-size:13px}.cabinet{transform:none}}
 @media(max-width:380px){nav{gap:9px;font-size:13px}nav .pill{padding:6px 8px}}
-#about .languages{font-size:17px;letter-spacing:0}
-.languages strong{margin-right:12px}
+.ign{display:inline-block;background:#ffab7f;color:var(--i);font:bold italic 1.18em Georgia,serif;padding:0 .28em .08em;transform:rotate(-3deg);border-radius:4px;box-shadow:0 2px var(--i)}
+
 
 
 h1 i{display:inline-block}
