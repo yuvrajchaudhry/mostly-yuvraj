@@ -30,11 +30,11 @@ details:nth-child(3) .icon{background:#c4d9ac}
 #about .languages{font-size:17px;letter-spacing:0}
 .languages strong{margin-right:12px}
 
-h1{font-size:min(7.75vw,106px);line-height:.97}
+
 h1 i{display:inline-block}
-h1 svg{width:80%}
+
 #interests ul{display:flex;flex-wrap:wrap;gap:10px;margin:0;padding:0;list-style:none}
 #interests li{padding:8px 15px;border:1px solid #2225;border-radius:30px}
 #publication a:hover{text-decoration:underline;text-decoration-color:var(--o)}
 #publication p{margin:18px 0 6px}
-@media(max-width:760px){h1{font-size:15vw}#interests li{font-size:15px;padding:6px 11px}}
+@media(max-width:760px){#interests li{font-size:15px;padding:6px 11px}}
