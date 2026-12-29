@@ -5,10 +5,10 @@
 @media(max-width:760px){header{height:76px}nav{gap:16px;font-size:14px}nav .pill{padding:7px 11px;gap:4px}.hero{display:block;padding:54px 0 28px}h1{font-size:17vw}.art{max-width:420px;display:block;margin:20px auto 0}.intro{margin:30px 0 22px}.actions{gap:19px;font-size:15px}.dark{padding:13px 17px}.sectionhead{align-items:start;flex-direction:column;gap:20px}summary{gap:12px}summary small{display:none}.icon{width:52px;height:52px;font-size:26px}details p{margin-left:0}.logo{font-size:32px}}
 @media(prefers-reduced-motion:reduce){html{scroll-behavior:auto}}
 </style><link rel="stylesheet" href="universe.css"><div id="progress"></div>
-<header><a class="logo" href="#" aria-label="Yuvraj Singh Chaudhry home">yc<span>.</span></a><nav><a href="#projects" data-mode="0">Work</a><a href="#play">Play</a><a href="#about">About</a><a class="edu" href="#education">Education</a><a class="pill" href="#connect">Connect ↗</a></nav></header>
+<header><a class="logo" href="#" aria-label="Yuvraj Singh Chaudhry home">yc<span>.</span></a><nav><a href="#projects" data-mode="0">Work</a><a href="#projects" data-mode="1">Play</a><a href="#about">About</a><a class="edu" href="#education">Education</a><a class="pill" href="#connect">Connect ↗</a></nav></header>
 <main><div class="hero"><div><h1>Hey, I’m<br><i>Yuvraj<span>.</span><svg viewBox="0 0 340 20"><path d="M4 17Q150 -5 334 9Q197 6 8 20" fill="var(--o)"/></svg></i></h1>
-<p class="intro">I’m an AI engineer. I build agents and put language models to the test.</p>
-<div class="actions"><a class="pill dark" href="#projects" data-mode="0">Explore my work ↓</a><a class="plain" href="#play">Off duty ↗</a></div></div>
+<p class="intro">I work on AI agents in South Korea. After hours, you might catch me streaming as ygamer.</p>
+<div class="actions"><a class="pill dark" href="#about">Get to know me ↓</a><a class="plain" href="#projects" data-mode="1">Off duty ↗</a></div></div>
 <button class="art" aria-label="Switch mascot to play mode" title="Click to switch modes">
 <svg viewBox="0 0 540 485" stroke="var(--i)" stroke-width="5" stroke-linecap="round" stroke-linejoin="round" fill="var(--p)" aria-hidden="true">
 <defs><path id="spark" d="M0 -24Q2 -2 18 0Q2 3 0 24Q-3 2 -18 0Q-2 -3 0 -24Z"/></defs>
@@ -39,13 +39,31 @@
 <g fill="none" stroke-width="2"><path d="M463 405Q500 398 484 357l-4 13m4 -13 9 10"/></g><text id="hint" x="447" y="438" transform="rotate(-9 424 438)" stroke="none" fill="var(--i)" font-family="Segoe Print, cursive" font-size="18">click me!</text>
 </svg></button></div>
 <section id="projects"><div class="sectionhead"><h2 id="heading">Selected work</h2><div class="switch"><button data-mode="0" aria-pressed="true">Work</button><button data-mode="1" aria-pressed="false">Play</button></div></div>
-<div id="list"></div></section>
+<div id="list">
+<div class="feature" id="soon">
+<svg aria-hidden="true" viewBox="0 0 300 210" stroke="var(--i)" stroke-width="4" stroke-linejoin="round" stroke-linecap="round">
+<ellipse cx="149" cy="184" rx="102" ry="7" fill="var(--i)" stroke="none"/>
+<g transform="rotate(-5 150 110)">
+<path d="M61 167V59Q61 49 72 49H119L137 68H225Q237 68 237 80V167Z" fill="#e9471c"/>
+<g class="paper"><rect x="91" y="34" width="115" height="119" rx="10" fill="var(--p)"/>
+<path d="M127 61v9m41 -9v9m-47 9q26 32 54 0" fill="none" stroke-width="6"/></g>
+<path d="M64 169 48 111Q46 101 59 101H241Q251 101 248 112L234 171Q232 180 224 180H75Q66 180 64 169Z" fill="var(--o)"/>
+<rect x="78" y="120" width="48" height="18" rx="4" fill="var(--p)"/>
+</g>
+<path d="M24 71l-14-4m27-14L26 39m29 4-4-16" fill="none"/>
+<path d="M249 15q1 24 19 25-18 2-19 25-2-23-19-25 17-1 19-25Z" fill="var(--p)"/>
+</svg>
+<h3>Coming soon<span>.</span></h3></div>
+<div class="feature" id="profile" hidden><h3>ygamer<span>.</span></h3><div>
+<p>I go by ygamer in-game. Sometimes I stream what I’m playing, too.</p>
+<div class="gaming"><a href="https://youtube.com/@ygamerOnAir">YouTube ↗</a><a href="https://instagram.com/ygameronair">Instagram ↗</a><a href="https://steamcommunity.com/id/captainyg">Steam ↗</a></div>
+<a href="#play" class="pill dark">Try the aim trainer ↓</a></div></div></div></section>
 <section id="about"><h2>About me</h2><div>
-<p>I’m Yuvraj Singh Chaudhry, but my friends call me Yuvi. I’m from India and now live in South Korea.</p>
+<p>I’m Yuvraj Singh Chaudhry, but my friends call me Yuvi. I’m originally from India and now call South Korea home.</p>
 <p>My master’s research started with a puzzle. Could I piece together a photo from the updates a model shared during training?</p>
 <p>These days, I’m drawn to the moments when two AI agents get the same task and take completely different paths. I like tracing their decisions back to the point where they split.</p>
-<p>Off the clock, I play video games and occasionally stream as <a href="#play">ygamer</a>. I also love playing football, travelling and wandering through the quieter corners of a city.</p>
-<p class="languages">I speak English, Hindi and Korean.</p>
+<p>Off the clock, I play video games and occasionally stream as <a href="#projects" data-mode="1">ygamer</a>. I also love playing football, travelling and wandering through the quieter corners of a city.</p>
+<p class="languages">Feel free to say hello in English, Hindi or Korean.</p>
 <a href="#experience" class="plain">Work experience ↓</a></div></section>
 <section class="chapter" id="interests"><h2>Interests</h2>
 <div><div id="graph" role="group" aria-label="Interest connections. Select a topic to highlight its neighbors.">
@@ -68,7 +86,7 @@
 <p>In federated learning, a device can share model updates without sending the images it trained on. We used differential evolution to reconstruct images from those updates, showing how much visual information can still leak through shared gradients.</p>
 </article>
 <article>
-<small>2020 · <cite>ICRITO</cite></small>
+<small>2020 · <cite>8th International Conference on Reliability, Infocom Technologies and Optimization (Trends and Future Directions) (ICRITO)</cite></small>
 <h3><a href="https://drajayrana.com/wp-content/uploads/2020/11/Paper-10.pdf">Enhancing Security Measures of AI Applications ↗</a></h3>
 <div class="authors">Yuvraj Singh Chaudhry, Upasana Sharma &amp; Ajay Rana</div>
 <p>What happens when an AI application’s own safeguards fail? We examined how software faults or outside interference could lead to unsafe behaviour in systems such as robots. We proposed Guard Masking as an alternative way to protect those applications.</p>
@@ -78,11 +96,11 @@
 <article class="entry"><small>2018 – 2021 · Noida, India</small><h3>Amity University</h3><strong>Bachelor of Computer Applications</strong><p>My projects spanned computer vision and Android development. I built a face recognition system that matched students to attendance records and automated roll call.</p></article>
 <article class="entry"><small>2018 · Delhi, India</small><h3>Happy School</h3><strong>Science</strong><p>Yeah, I was a PCMB kid.</p></article></div></section>
 <section class="chapter" id="experience"><h2>Experience</h2><div>
-<article class="entry"><small>Oct 2025 – Present · South Korea</small><h3>Samsung DS</h3><strong>Engineer</strong><p>I evaluate large language models and work on the infrastructure that serves them. I also develop AI agents to help engineering teams at Samsung DS with their everyday work.</p></article>
+<article class="entry"><small>Oct 2025 – Present · South Korea</small><h3>Samsung DS</h3><strong>Engineer</strong><p>I evaluate large language models and work on the infrastructure that serves them. I also develop AI agents to help engineering teams with their everyday work.</p></article>
 <article class="entry"><small>Nov 2021 – Jul 2022</small><h3>Keywords Studios</h3><strong>Software Tester · Functional QA</strong><p>I tested AAA games and explored augmented reality (AR) environments, checking how players interacted with virtual objects and spaces.</p></article>
 <article class="entry"><small>Aug – Oct 2021</small><h3>OMLogic</h3><strong>Software Development Intern</strong><p>I worked on mobile applications for e-commerce and healthcare using Flutter.</p></article>
 <a class="plain" href="https://www.linkedin.com/in/yuvrajchaudhry/">More on LinkedIn ↗</a></div></section>
-<section id="play"><div><h2>ygamer</h2><p>I stream Counter-Strike 2 on YouTube as ygamer. You’ll find live matches and highlights from the games I play with friends.</p><p><a class="plain" href="https://youtube.com/@ygamerOnAir">Watch on YouTube ↗</a></p><p>Hit as many targets as you can in 15 seconds.</p></div>
+<section id="play"><div><h2>Warm-up</h2><p>Hit as many targets as you can in 15 seconds.</p></div>
 <div class="cabinet"><div class="score"><span id="hits">Hits 0</span><span id="record">Best 0</span><span id="time">15s</span></div><div id="field"><div id="menu"><h3 id="result" aria-live="polite">Aim break</h3><button class="pill dark" id="start">Start round ↗</button></div><button id="target" hidden aria-label="Hit target"></button></div></div></section>
 <section id="connect"><div><h2>Say hello.</h2><p>Want to talk AI, compare projects or queue for a game?</p></div><div id="links">
 <a href="https://www.linkedin.com/in/yuvrajchaudhry/">LinkedIn <small>Yuvraj Singh Chaudhry ↗</small></a>
@@ -90,26 +108,31 @@
 <a href="https://youtube.com/@ygamerOnAir">YouTube <small>@ygamerOnAir ↗</small></a>
 <a href="https://instagram.com/yuvraj.chaudhry">Instagram <small>@yuvraj.chaudhry ↗</small></a>
 <a href="https://instagram.com/ygameronair">Gaming IG <small>@ygameronair ↗</small></a>
+<a href="https://steamcommunity.com/id/captainyg">Steam <small>captainyg ↗</small></a>
 <a href="https://x.com/yuvrajchaudhry_">X <small>@yuvrajchaudhry_ ↗</small></a>
 </div></section></main>
 
 <footer><span>© Yuvraj Singh Chaudhry</span><a href="#">Back to top ↑</a></footer>
 <script src="motion.js"></script><script>
-const projects=[
-[['⌘','Agent Trace Kit','Developer tools','An SDK for tracing AI agents. The question behind it is simple. When an agent takes a wrong turn, can I follow its steps and see where it happened?'],['≋','LLM evaluation','AI systems','I’ve been working on a platform for comparing model behavior across runs. I’m especially interested in the cases where a single score hides what went wrong.'],['◎','Federated learning','Privacy research','I explored how differential evolution could help reconstruct an image from shared model gradients. The motivation was to understand what a training update might expose about private data.']],
-[['⊕','Counter-Strike 2','Gaming','I play Counter-Strike 2 with friends. Try the aim challenge below for a quick warm-up.'],['▷','ygamer','YouTube','I stream under the name ygamer and share match highlights on YouTube and Instagram.']]];
 const $=s=>document.querySelector(s), reduced=matchMedia('(prefers-reduced-motion: reduce)');
 let mode=0;
 function move(s,k,o){if(!reduced.matches && window.Motion)Motion.animate(s,k,o)}
 function show(n){
  mode=n; $('#heading').textContent=n?'Off duty':'Selected work';
- $('#list').innerHTML=projects[n].map(([i,t,c,d])=>'<details><summary><span class="icon">'+i+'</span><h3>'+t+'</h3><small>'+c+'</small><b aria-hidden="true">+</b></summary><p>'+d+'</p></details>').join('');
- if(n) $('#list').insertAdjacentHTML('beforeend','<p><a class="plain" href="#play">Try the aim challenge ↓</a></p>'); document.querySelectorAll('.switch button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.mode===n));
+ $('#soon').hidden=!!n;
+ $('#profile').hidden=!n;
+ document.querySelectorAll('.switch button').forEach(b=>b.setAttribute('aria-pressed',+b.dataset.mode===n));
  $('.art').setAttribute('aria-label','Switch mascot to '+(n?'work':'play')+' mode');
  $('#eyes').innerHTML=n?'<path d="M197 168l23 20m0 -20 -23 20m63 -10h28m-14 -14v28" stroke="var(--o)" stroke-width="7"/>':'<path d="M212 164v23m56 -23v23"/>';
  $('#hint').textContent=n?'gg!':'click me!';
  move('#list',{opacity:[0,1],y:[10,0]},{duration:.32});
 }
+function peek(){move('.paper',{y:[20,-10,0],rotate:[-3,4,0]},{duration:.75})}
+const revealFolder=new IntersectionObserver(entries=>{
+ if(entries[0].isIntersecting){peek();revealFolder.disconnect()}
+});
+revealFolder.observe($('#soon'));
+$('#soon').onpointerenter=peek;
 show(0);document.querySelectorAll('[data-mode]').forEach(b=>b.onclick=()=>show(+b.dataset.mode));
 $('.art').onclick=()=>{show(1-mode);move('#buddy',{y:[0,-26,0],rotate:[0,5,0]},{duration:.46})};
 move('#buddy',{x:[35,0],rotate:[7,0]},{type:'spring',stiffness:135,damping:11});

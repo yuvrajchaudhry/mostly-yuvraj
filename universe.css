@@ -58,3 +58,15 @@ h1 i{display:inline-block}
 #publication article+article{border-top:1px solid #221f1940;padding-top:32px;margin-top:32px}
 #publication .authors{font-size:15px;color:#534d44}
 #publication p{max-width:58ch}
+.feature:not([hidden]){display:flex;align-items:center;justify-content:center;gap:6%;min-height:310px;padding:32px 5%;border-radius:22px;background:#c1cefa;background-image:radial-gradient(#1b1a1726 .9px,transparent 1px);background-size:18px 18px}
+.feature svg{width:34%;max-width:285px}
+.feature h3{font-size:clamp(54px,7vw,104px);letter-spacing:-.07em;line-height:1}
+.feature h3 span{color:var(--o)}
+#profile{background-color:#dbe6c7}
+#profile p{font-size:19px;max-width:34ch;margin:0}
+.gaming{display:flex;gap:16px;flex-wrap:wrap;margin:20px 0 26px}
+.gaming a{border-bottom:1px solid}
+.gaming a:hover{color:#a6310b}
+#play h2{font-size:clamp(48px,6vw,86px)}
+#publication small{display:block;line-height:1.5}
+@media(max-width:760px){.feature:not([hidden]){flex-direction:column;gap:22px;text-align:center}.feature svg{width:60%;max-width:200px}.feature h3{font-size:clamp(41px,11vw,68px)}.gaming{justify-content:center;font-size:15px;gap:12px}}
