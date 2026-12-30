@@ -1,7 +1,7 @@
 const target=$('#target'),start=$('#start'),field=$('#field');
 let best=0,points=0,deadline=0,timer;
 try{best=Number(localStorage.getItem('yc.aim'))||0}catch{}
-$('#record').textContent='Best '+best;
+$('#record').textContent=t('best')+' '+best;
 function place(){
  target.style.left=Math.random()*(field.clientWidth-54)+'px';
  target.style.top=Math.random()*(field.clientHeight-54)+'px';
@@ -9,25 +9,25 @@ function place(){
 }
 function tick(){
  const left=Math.max(0,Math.ceil((deadline-performance.now())/1000));
- $('#time').textContent=left+'s';
+ $('#time').textContent=left+t('sec');
  if(left)return;
  clearInterval(timer);
  target.hidden=true;
  $('#menu').hidden=false;
- $('#result').textContent=points+(points===1?' hit':' hits')+(points>best?' · New best!':'');
+ finished=true;newBest=points>best;$('#result').textContent=scoreText(points,newBest);
  best=Math.max(best,points);
- $('#record').textContent='Best '+best;
+ $('#record').textContent=t('best')+' '+best;
  try{localStorage.setItem('yc.aim',best)}catch{}
- start.textContent='Play again ↗';
+ start.firstChild.data=t('again')+' ';
  if(document.activeElement===target)start.focus({preventScroll:true});
 }
 start.onclick=()=>{
- points=0;deadline=performance.now()+15000;
- $('#hits').textContent='Hits 0';
+ finished=false;points=0;deadline=performance.now()+15000;
+ $('#hits').textContent=t('hits')+' 0';
  $('#menu').hidden=true;target.hidden=false;
  place();tick();timer=setInterval(tick,80);target.focus({preventScroll:true});
 };
-target.onclick=()=>{if(performance.now()>=deadline)return tick();$('#hits').textContent='Hits '+(++points);place()};
+target.onclick=()=>{if(performance.now()>=deadline)return tick();$('#hits').textContent=t('hits')+' '+(++points);place()};
 target.onkeydown=e=>{if(e.repeat)e.preventDefault()};
 addEventListener('resize',()=>{if(!target.hidden)place()});
 function progress(){$('#progress').style.transform='scaleX('+Math.min(1,scrollY/Math.max(1,document.documentElement.scrollHeight-innerHeight))+')'}
@@ -65,7 +65,7 @@ function highlightTopic(index){
     topic.classList.toggle('related',neighbors.has(i));
     if(i===selected || neighbors.has(i)) move(topic,{scale:[.94,1.04,1]},{duration:.32,delay:i===selected?0:.09});
   });
-  document.querySelector('.graph-status').textContent=selected<0?'All topics':topics[selected].textContent+' connects to '+[...neighbors].map(i=>topics[i].textContent).join(', ');
+  document.querySelector('.graph-status').textContent=selected<0?t('all'):topics[selected].textContent+t('related')+[...neighbors].map(i=>topics[i].textContent).join(', ');
 }
 topics.forEach((topic,i)=>{
   topic.style.left=positions[i][0]+'%';
