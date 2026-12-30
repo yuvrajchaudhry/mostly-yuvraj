@@ -81,3 +81,18 @@ const graphObserver=new IntersectionObserver(entries=>{
   topics.forEach((topic,i)=>move(topic,{scale:[.8,1],opacity:[0,1]},{duration:.32,delay:i*.045}));
 });
 graphObserver.observe(graph);
+
+// A single entrance per illustration. Hover replays a small tilt.
+const sketches=new IntersectionObserver(entries=>{
+ for(const {target:art,isIntersecting} of entries){
+  if(!isIntersecting)continue;
+  sketches.unobserve(art);
+  move(art,{y:[14,0],rotate:[-6,0],opacity:[.3,1]},{duration:.55});
+ }
+},{threshold:.25});
+document.querySelectorAll('.sketch').forEach(art=>{
+ sketches.observe(art);
+ art.onpointerenter=event=>{
+  if(event.pointerType==='mouse')move(art,{rotate:[0,6,-3,0]},{duration:.55});
+ };
+});
